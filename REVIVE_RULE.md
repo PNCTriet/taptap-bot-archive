@@ -4,7 +4,7 @@ Có 2 cách dùng:
 - **Cách A**: một bot mới thay cho một bot cũ cụ thể (khuyến nghị, giữ đúng vai trò từng bot).
 - **Cách B**: một bot mới nạp context của cả team (tất cả bot của Thư và Nhi).
 
-Repo: `PNCTriet/taptap-bot-archive` (private). Bot mới cần có quyền đọc repo này (qua GitHub connector hoặc `gh`).
+Repo: `PNCTriet/taptap-bot-archive` (public). Repo public, bot mới đọc trực tiếp được (qua GitHub connector, `gh` hoặc link raw).
 
 ---
 
@@ -14,7 +14,7 @@ Repo: `PNCTriet/taptap-bot-archive` (private). Bot mới cần có quyền đọ
 NHIỆM VỤ: HỒI SINH CONTEXT CỦA MỘT BOT CŨ
 
 Bạn sẽ thay thế bot cũ: <bot-slug> của <owner>   (owner: thu hoặc nhi)
-Nguồn: repo private PNCTriet/taptap-bot-archive, thư mục bots/<owner>/<bot-slug>/
+Nguồn: repo public PNCTriet/taptap-bot-archive, thư mục bots/<owner>/<bot-slug>/
 
 Làm nhanh, ít bước, không hỏi lại trừ khi bị kẹt. Trả lời bằng tiếng Việt.
 
@@ -45,7 +45,7 @@ BÁO CÁO CUỐI (ngắn gọn):
 ````text
 NHIỆM VỤ: NẠP CONTEXT CỦA CẢ TEAM TAPTAP / OFF DAY
 
-Nguồn: repo private PNCTriet/taptap-bot-archive, toàn bộ thư mục bots/thu/ và bots/nhi/.
+Nguồn: repo public PNCTriet/taptap-bot-archive, toàn bộ thư mục bots/thu/ và bots/nhi/.
 
 Làm nhanh, ít bước, không hỏi lại trừ khi bị kẹt. Trả lời bằng tiếng Việt.
 

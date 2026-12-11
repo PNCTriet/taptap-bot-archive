@@ -2,7 +2,7 @@
 
 Dành cho **Thư** và **Nhi**: mở chat với **từng bot** trên tài khoản cũ của bạn, thay `<owner>` (`thu` hoặc `nhi`) và `<bot-slug>` (tên bot viết thường, không dấu, ví dụ `devin`), rồi dán toàn bộ phần trong khung bên dưới. Làm lần lượt với tất cả các bot, kể cả bot ít dùng.
 
-Repo đích: `PNCTriet/taptap-bot-archive` (private).
+Repo đích: `PNCTriet/taptap-bot-archive` (public).
 
 ---
 
@@ -13,7 +13,7 @@ NHIỆM VỤ: XUẤT TOÀN BỘ CONTEXT CỦA BẠN LÊN REPO LƯU TRỮ (trư�
 
 Chủ tài khoản của bạn: <owner>            (điền: thu hoặc nhi)
 Tên bot của bạn (slug): <bot-slug>   (chữ thường, không dấu, ví dụ: devin)
-Repo đích: PNCTriet/taptap-bot-archive (private), nhánh main
+Repo đích: PNCTriet/taptap-bot-archive (public), nhánh main
 Thư mục của bạn: bots/<owner>/<bot-slug>/
 
 Hãy làm việc này nhanh, ít bước, không hỏi lại trừ khi bị kẹt. Mọi nội dung viết bằng tiếng Việt, rõ và ngắn; giữ nguyên tiếng Anh cho tên kỹ thuật, lệnh, đường dẫn, link. Không dùng dấu gạch ngang dài (em-dash).

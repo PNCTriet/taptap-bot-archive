@@ -56,7 +56,7 @@ taptap-bot-archive/
 3. **Hồi sinh trên tài khoản mới**: tạo bot mới, dán prompt trong [REVIVE_RULE.md](REVIVE_RULE.md) kèm `<owner>` và `<bot-slug>`. Bot mới đọc dữ liệu, lưu lại memory, tạo lại skill, và báo lại những gì đã nắm được.
 
 ## Quyền riêng tư
-- Repo này là **private**. Không đổi sang public, không chia sẻ ra ngoài nhóm.
+- Repo này là **public**: ai cũng đọc được. Chỉ ghi thông tin chấp nhận công khai.
 - **Không bao giờ commit**: mật khẩu, API key, token, OTP / mã xác thực, số thẻ, cookie, private key, file `.env`.
 - Gặp dữ liệu nhạy cảm thì thay bằng `[REDACTED: <loại dữ liệu>]`, ví dụ `[REDACTED: API key Supabase]`.
 - Chỉ ghi tên / nhãn tài khoản dịch vụ (ví dụ "Gmail studio"), không ghi thông tin đăng nhập.
